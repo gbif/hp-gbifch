@@ -1,0 +1,25 @@
+---
+#excludeFromArchive: true
+klass: "newspost"
+title:  "Call for proposals for 2027 Capacity Enhancement Support Programme"
+date:   2026-08-13
+categories: [Annonces, International]
+lang-ref: cesp-2027-call
+background: https://api.gbif.org/v1/image/QA4yj7qA_ZKLk7zytS5-Ni9dpCg=/1200x500/http%3A%2F%2Fimages.ctfassets.net%2Fuo17ejk9rkwj%2F526Vs5uq0CZeem4q7JwM1l%2F10b2bcf13a44e9815865559d80dc26d9%2Fcesp-27_Artboard_3_copy_9.png
+preTitle: 19 janvier 2027
+cta:
+- text: Official webpage
+  isPrimary: true
+  href: https://www.gbif.org/news/342v2yvyNBNEkHzDcNQQCZ/call-for-proposals-for-2027-capacity-enhancement-support-programme
+---
+The GBIF Secretariat is pleased to announce that the 2027 call for the Capacity Enhancement Support Programme (CESP) is now open.
+
+This call invites proposals for collaborative capacity enhancement projects, led by GBIF Participant nodes. Please find the full details at the link below. Concept notes must be submitted through the  GBIF Grants Portal by 19 January 2027, 16:00 CET (UTC+1).
+
+You can find further information about the Programme and the projects previously supported here: [https://gbif.link/cesp](https://gbif.link/cesp).
+
+Looking for project partners? You’re welcome to contact your regional representatives for guidance. You can also post requests on the GBIF Community Forum in the nodes category explaining the capacity needs you aim to address and the type of involvement you are looking for. We invite all nodes to follow the discussions to be involved in the programme.
+
+Have questions about the 2027 CESP call? Register to join the Q&A session on 8 December 2026 at 08:00 CET (UTC+1): [https://www.gbif.org/event/5o7afcgI0G5RfSacP3kmIF/cesp-2027-call-for-proposals-qampa-session](https://www.gbif.org/event/5o7afcgI0G5RfSacP3kmIF/cesp-2027-call-for-proposals-qampa-session)
+
+Please direct questions about the call to CESP@gbif.org.  Please note that from 21 December 2026 to 4 January 2027 response may be delayed due to limited staff availability and office closures over the festive period.
