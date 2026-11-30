@@ -2,7 +2,7 @@
 #excludeFromArchive: true
 klass: "newspost"
 title:  "Call for proposals for 2027 Capacity Enhancement Support Programme"
-date:   2026-08-13
+date:   2026-11-30
 categories: [Annonces, International]
 lang-ref: cesp-2027-call
 background: https://api.gbif.org/v1/image/QA4yj7qA_ZKLk7zytS5-Ni9dpCg=/1200x500/http%3A%2F%2Fimages.ctfassets.net%2Fuo17ejk9rkwj%2F526Vs5uq0CZeem4q7JwM1l%2F10b2bcf13a44e9815865559d80dc26d9%2Fcesp-27_Artboard_3_copy_9.png
