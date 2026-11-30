@@ -1,5 +1,5 @@
 ---
-#excludeFromArchive: true
+excludeFromArchive: true
 klass: "newspost"
 title:  "GBIF newsletter October 2026"
 date:   2026-10-30
