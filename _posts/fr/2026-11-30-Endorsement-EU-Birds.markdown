@@ -4,7 +4,7 @@ klass: "newspost"
 title:  "Appel à soutenir une lettre de scientifiques en faveur des directives européennes Oiseaux et Habitats"
 date:   2026-11-30
 categories: [Appel, International]
-lang-ref: cesp-2027-call
+lang-ref: endo-eu-birds
 background: assets/images/posts/2026-11-30-EndorsementEUDirectives.png
 preTitle: 13 décembre 2026
 cta:
