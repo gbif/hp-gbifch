@@ -42,7 +42,7 @@ Les chercheurs et chercheuses qui n’ont pas encore signé la lettre originale 
 
 [Formulaire de signature individuelle](https://forms.gle/qUXoMera3LS6WdF59){: .button .is-primary target="_blank"}
 
-Lire la [lettre ouverte des scientifiques](https://sites.google.com/view/european-scientists-for-nature/appeal-from-the-european-scientific-community?authuser=0){: .button .is-primary target="_blank"} et consulter la liste des signataires
+Lire la [lettre ouverte des scientifiques](https://sites.google.com/view/european-scientists-for-nature/appeal-from-the-european-scientific-community?authuser=0){: target="_blank"} et consulter la liste des signataires
 
-{ .box}
+{: .box }
 En ce moment décisif, la voix collective des sociétés savantes peut faire une réelle différence. Votre soutien contribuera à démontrer l’engagement de la communauté scientifique en faveur d’une protection de la nature forte et fondée sur des données probantes en Europe.
