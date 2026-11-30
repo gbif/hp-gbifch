@@ -24,7 +24,7 @@ Nous rassemblons des sociétés et associations scientifiques internationales, e
 
 Comment votre organisation peut-elle aider ?
 
-1. Soutenir la lettre des scientifiques au nom de votre organisation
+1) Soutenir la lettre des scientifiques au nom de votre organisation
 
 Nous invitons votre société savante à soutenir officiellement la lettre signée par plus de 2 500 chercheurs et chercheuses. Les soutiens institutionnels seront présentés collectivement à la présidente de la Commission européenne.
 
@@ -32,11 +32,11 @@ Nous invitons votre société savante à soutenir officiellement la lettre sign�
 
 **Date limite : 13 décembre 2026**
 
-2. Partager cette invitation avec vos sociétés membres nationales
+2) Partager cette invitation avec vos sociétés membres nationales
 
 Si votre organisation compte des sociétés scientifiques nationales ou régionales affiliées, nous vous serions très reconnaissants de leur transmettre cette invitation afin qu’elles puissent également soutenir la lettre de manière indépendante.
 
-3. Encourager vos membres à signer à titre individuel
+3) Encourager vos membres à signer à titre individuel
 
 Les chercheurs et chercheuses qui n’ont pas encore signé la lettre originale des scientifiques peuvent toujours le faire jusqu’au 22 novembre 2026.
 
