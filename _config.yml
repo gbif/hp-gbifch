@@ -95,7 +95,6 @@ exclude:
   - _posts/en
   - _posts/it
   - _posts/de
-  - en/
   - it/
   - de/
 
