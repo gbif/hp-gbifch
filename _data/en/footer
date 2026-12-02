@@ -1,1 +1,38 @@
+# Footer content is organized in columns.
+# You can also add a small print license statement at the bottom.
 
+# Columns (the more you add, the narrower they will be)
+columns:
+  - name: Partenaires
+    description: |
+      [<img src="assets/images/logos/infospecies_logoWeb2.jpg" alt="Logo" style="width: 100%; height: 100%; object-fit: cover;"/>](https://www.infospecies.ch/fr/){:target="_blank"}
+  - description: |
+      [OFEV, Office fédéral de l'environnement](https://www.bafu.admin.ch/fr){:target="_blank"}
+
+  - name: Code
+    description: | # Can be Markdown See `_data/footer.yml` to customize the footer.
+      Ce projet est open source
+  
+  - name: Contact
+    description: | # Can be Markdown
+     * GBIF Switzerland / info fauna
+     * [E-mail](mailto:contact@gbif.ch)
+
+  # EXAMPLE
+  #- name: Group name
+  #  description: |
+  #    An optional description. Can be markdown
+  #  links: # optional as well
+  #  - text: link title
+  #    href: http://example.com
+  #  - text: link title 2
+  #    href: http://example2.com
+  #  connectIcons: true # optional - show social icons (defined in _config.yml)
+
+
+# Small print license statement to add at the bottom of the footer. Can be Markdown
+# Will be prefixed by "© {{ site.author }}" if defined in _config.yml
+# Will be postfixed by "Powered by GBIF"
+# (Disabled by default, remove the '#' lines on the following two lines to enable.)
+#license: >
+#  Content on this site is licensed under an [Creative Commons Attribution 4.0 License](https://creativecommons.org/licenses/by/4.0/).
