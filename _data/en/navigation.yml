@@ -3,10 +3,10 @@
 - text: Data
   menu:
     - text: Observations
-      href: /occurrence/search?publishingOrg=64ee55c9-570a-42af-b7da-3f13c6b4e5a9&basisOfRecord=OBSERVATION&basisOfRecord=MACHINE_OBSERVATION&basisOfRecord=HUMAN_OBSERVATION
+      href: /en/occurrence/search?publishingOrg=64ee55c9-570a-42af-b7da-3f13c6b4e5a9&basisOfRecord=OBSERVATION&basisOfRecord=MACHINE_OBSERVATION&basisOfRecord=HUMAN_OBSERVATION
     - text: Specimens
-      href: /occurrence/search?publishingOrg=9661d20d-86b6-4485-8948-f3c86b022fa7&basisOfRecord=PRESERVED_SPECIMEN&basisOfRecord=FOSSIL_SPECIMEN&basisOfRecord=LIVING_SPECIMEN
+      href: /en/occurrence/search?publishingOrg=9661d20d-86b6-4485-8948-f3c86b022fa7&basisOfRecord=PRESERVED_SPECIMEN&basisOfRecord=FOSSIL_SPECIMEN&basisOfRecord=LIVING_SPECIMEN
     - text: eDNA
-      href: /occurrence/search?basisOfRecord=MATERIAL_SAMPLE
+      href: /en/occurrence/search?basisOfRecord=MATERIAL_SAMPLE
 - text: News
   href: /en/news
