@@ -1,4 +1,4 @@
-/---
+---
 lang-ref: about
 title: About
 description: GBIF Switzerland
