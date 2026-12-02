@@ -11,7 +11,7 @@ permalink: /about
 
 {% include lightbox2_zoom.html %}
 
-# Mission de GBIF Suisse
+# La mission de GBIF Suisse
 
 GBIF.ch est chargé de :
 - Coordonner le réseau de partenaires suisses disposées à participer à l’effort global de mise à disposition des informations sur la biodiversité existantes en Suisse.
