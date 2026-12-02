@@ -1,4 +1,4 @@
----
+/---
 lang-ref: about
 title: About
 description: GBIF Switzerland
@@ -6,7 +6,7 @@ background: "{{ site.data.images.about.src }}"
 imageLicense:	"{{ site.data.images.about.caption }}"
 height: 70vh
 overlayColor: transparent
-permalink: /about
+permalink: /en/about
 ---
 
 {% include lightbox2_zoom.html %}
