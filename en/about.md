@@ -20,10 +20,10 @@ GBIF.ch is responsible for:
 
 {% include html_content/imagesAndGraphs.html key="gbif-ch-infrastructure-graph-fr" %}
 
-# Communiqué de la Confédération Suisse <br> (6 juillet 2016)
+# Press release from the Swiss Confederation <br> (6th July 2016)
 
-(…) Les données et les informations relatives à la biodiversité doivent être accessibles et partagées. Ce principe est à l’origine de la création en 1996 d’une banque de données internationale dénommée Global Biodiversity Information Facility (GBIF). Le Conseil fédéral a décidé aujourd’hui que la Suisse deviendrait membre à part entière du GBIF.
+(…) Data and information relating to biodiversity must be accessible and shared. This principle led to the creation in 1996 of an international database known as the Global Biodiversity Information Facility (GBIF). The Federal Council has today decided that Switzerland will become a full member of GBIF.
 
-Jusqu’à présent, la Suisse était membre associé du GBIF. En renforçant sa collaboration avec le GBIF, la Suisse participe au développement des connaissances fondamentales sur l’état et l’évolution de la biodiversité régionale et mondiale et met ce savoir à disposition des chercheurs, des autorités et du public. Le Centre Suisse de la Cartographie de la Faune, basé à l’université de Neuchâtel, est chargé d’assurer l’intégration des données suisses au réseau international. (…)
+Until now, Switzerland has been an associate member of GBIF. By strengthening its collaboration with GBIF, Switzerland is contributing to the development of fundamental knowledge on the state and trends of regional and global biodiversity and making this knowledge available to researchers, authorities and the public. The Swiss Centre for Fauna, based at the University of Neuchâtel, is responsible for ensuring that Swiss data is integrated into the international network. (…)
 
 {% include back-to-top.html %}
