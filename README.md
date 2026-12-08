@@ -11,7 +11,7 @@ General editing documentation: [gbif/hosted-portals](https://github.com/gbif/hos
 
 ## Languages
 
-**French is the root language** (`rootLang: fr`): French pages have no language prefix (`/about`), other languages do (`/en/about`).
+**French is the root language** (`rootLang: fr`).
 
 | Language | Pages | Online (production) |
 |---|---|---|
