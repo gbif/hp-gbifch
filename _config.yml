@@ -92,7 +92,6 @@ exclude:
   - .LICENSE
   - .netlify.toml
   - .README.md
-  - _posts/en
   - _posts/it
   - _posts/de
   - it/
