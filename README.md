@@ -16,7 +16,7 @@ General editing documentation: [gbif/hosted-portals](https://github.com/gbif/hos
 | Language | Pages | Online (production) |
 |---|---|---|
 | Français | [`fr/`](fr/) | ✓ |
-| English | [`en/`](en/) | ✓ (English news excluded) |
+| English | [`en/`](en/) | ✓ |
 | Deutsch | [`de/`](de/) | staging only |
 | Italiano | [`it/`](it/) | staging only |
 
