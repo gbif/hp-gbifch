@@ -1,5 +1,5 @@
 ---
-excludeFromArchive: true
+#excludeFromArchive: true
 klass: "newspost"
 title:  "Revue publique Darwin Core - juillet 2026"
 date:   2026-08-12
