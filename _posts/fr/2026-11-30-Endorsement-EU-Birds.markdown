@@ -10,7 +10,7 @@ preTitle: 13 décembre 2026
 cta:
 - text: Page officielle
   isPrimary: true
-  href: https://www.gbif.org/news/342v2yvyNBNEkHzDcNQQCZ/call-for-proposals-for-2027-capacity-enhancement-support-programme
+  href: https://sites.google.com/view/european-scientists-for-nature/appeal-from-the-european-scientific-community?authuser=0
 ---
 Les lois européennes de protection de la nature font face à une menace sérieuse.
 
